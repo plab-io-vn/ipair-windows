@@ -6,11 +6,11 @@ A small Windows app for the **iPair** and **iPair Pro** Bluetooth adapters for i
 
 ## Download
 
-1. **Download** (https://github.com/phiqd/ipair-windows/releases)
+1. **Download** (https://github.com/plab-io-vn/ipair-windows/releases)
 2. **Run it.** No administrator rights needed. The installer is not code-signed yet, so Windows may show a warning: choose **More info**, then **Run anyway**.
 3. **Open iPair** and hold the button on your iPair for 6 seconds. The app finds it and connects.
 
-All versions are on the [Releases](https://github.com/phiqd/ipair-windows/releases) page.
+All versions are on the [Releases](https://github.com/plab-io-vn/ipair-windows/releases) page.
 
 ## What it does
 
@@ -21,7 +21,7 @@ All versions are on the [Releases](https://github.com/phiqd/ipair-windows/releas
 - English and Vietnamese
 
 Needs Windows 10 or later (64-bit) with Bluetooth LE.
-No Windows PC? The [iPair web app](https://phiqd.github.io/ipair/) has the same screens for Android, computers, and iPhone or iPad with the Bluefy browser.
+No Windows PC? The [iPair web app](https://plab-io-vn.github.io/) has the same screens for Android, computers, and iPhone or iPad with the Bluefy browser.
 
 ## License
 
