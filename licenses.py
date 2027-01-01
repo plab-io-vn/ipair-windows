@@ -16,7 +16,7 @@ for c in crates:
 texts.setdefault((here / 'web/fonts/OFL.txt').read_text(encoding='utf-8').strip(), []).append('Be Vietnam Pro (font)')
 texts.setdefault((here / 'THIRD_PARTY.md').read_text(encoding='utf-8').strip(), []).append('Parts of the iPair page')
 with open(here / 'dist/licenses.txt', 'w', encoding='utf-8', newline='\r\n') as w:
-    w.write('iPair for Windows uses these open source components:\n\n' + '\n'.join(c.replace('|', '  -  ') for c in crates) + '\nBe Vietnam Pro (font)  -  OFL-1.1\n\niPair for Windows itself: GNU General Public License v3.0, https://github.com/phiqd/ipair-windows\n')
+    w.write('iPair for Windows uses these open source components:\n\n' + '\n'.join(c.replace('|', '  -  ') for c in crates) + '\nBe Vietnam Pro (font)  -  OFL-1.1\n\niPair for Windows itself: GNU General Public License v3.0, https://github.com/plab-io-vn/ipair-windows\n')
     for t, names in texts.items():
         w.write('\n\n' + '=' * 78 + '\n' + ', '.join(names) + '\n' + '=' * 78 + '\n' + t + '\n')
 print('licenses.txt', len(crates), 'crates', len(texts), 'texts')
